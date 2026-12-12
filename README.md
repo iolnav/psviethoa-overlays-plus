@@ -1,6 +1,9 @@
-# PSVietHoa Overlays Plus (`v1.0.0-beta`)
+# PSVietHoa Overlays Plus (`v1.0.0-beta` — Public Beta Test)
 
-**Tiện ích All-in-One chạy độc lập 100% trực tiếp trên PlayStation 5 Jailbreak (PS5 Fat · PS5 Slim · PS5 Pro):**
+> **[BETA TEST]** Phiên bản hiện đang trong giai đoạn **Beta Test** thử nghiệm cộng đồng.
+> **Đã kiểm thử & xác nhận hoạt động ổn định thực tế trên máy `PS5 Pro — Firmware 10.20`** (hỗ trợ đầy đủ **PS5 Fat · PS5 Slim · PS5 Pro** chạy Jailbreak `elfldr` + `kstuff`).
+
+**Tiện ích All-in-One chạy độc lập 100% trực tiếp trên PlayStation 5 Jailbreak:**
 **Dịch Game Việt Hóa Offline & AI Online thời gian thực trên màn hình TV** · **Thuyết Minh 30 Giọng Đọc AI Tiếng Việt 24kHz** · **Chế Độ Thuyết Minh 0 ms Cho Game Đã Sẵn Tiếng Việt** · **OSD Hiệu Năng & Điều Khiển Quạt** · **Cheat Hub & Chặn DNS Cập Nhật Sony**.
 
 > **Không cần mở PC đi kèm · Không cần Capture Card · Không cần Remote Play · Không cần `etaHEN`.**
