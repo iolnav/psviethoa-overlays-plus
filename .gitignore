@@ -1,5 +1,5 @@
 # Build intermediates & caches
-build/
+/build/
 __pycache__/
 *.pyc
 *.pyo
@@ -7,18 +7,19 @@ __pycache__/
 *.obj
 *.tmp
 
-# External SDKs, debug memory dumps & separate workspace repos
-tools/ps5sdk/
-tools/dumps/
-console-translator-pc/
-psvh_ct/
-payload/
-models/
+# External SDKs, debug memory dumps & separate workspace repos (anchored to root)
+/tools/ps5sdk/
+/tools/dumps/
+/console-translator-pc/
+/psvh_ct/
+/payload/
+/models/
 
 # Heavy release binary assets (distributed via GitHub Releases)
-release/*.elf
-release/*.zip
-release/thuyetminh/*.elf
-release/thuyetminh/models/**/*.ort
-release/thuyetminh/models/tts/*.bin
-release/thuyetminh/viethoa/*.vhbin
+/release/*.elf
+/release/*.zip
+/release/thuyetminh/*.elf
+/release/thuyetminh/models/**/*.ort
+/release/thuyetminh/models/tts/*.bin
+/release/thuyetminh/models/tts/*.tsv
+/release/thuyetminh/viethoa/*.vhbin

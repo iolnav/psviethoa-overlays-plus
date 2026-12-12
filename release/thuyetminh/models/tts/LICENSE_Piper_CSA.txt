@@ -1,0 +1,6 @@
+Piper v3 Vietnamese voices (Ngọc Lan, Minh Anh, Quang Huy) for PS Translator.
+
+Model: CakeByVPBank/piper-pgl-v4-vi_VN-version39_epoch39
+(https://huggingface.co/CakeByVPBank/piper-pgl-v4-vi_VN-version39_epoch39), MIT License.
+Built on Piper TTS (https://github.com/rhasspy/piper). The ONNX graph is unchanged apart
+from the sherpa-onnx metadata; tokens.txt is its phoneme_id_map.

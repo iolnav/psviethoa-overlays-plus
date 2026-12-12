@@ -1,0 +1,16 @@
+Trà Đá TTS
+==========
+Code (trada_tts/, scripts/, web/*.js, web/*.html, web/serve.py): Apache License 2.0 (see LICENSE).
+Model weights (trada-tts-10m.safetensors, trada-tts-10m-2step.safetensors, onnx/enc.onnx, onnx/cfm.onnx, onnx/cfm2.onnx,
+onnx/dec.onnx, onnx/*.int8.onnx, int8/trada-int8.bin, voices/): CC BY-NC-SA 4.0, because they are trained on the viVoice dataset (capleaf/viVoice, CC BY-NC-SA 4.0).
+They are also trained on about 61 hours of YodaLingua-Vietnamese (Thomcles/YodaLingua-Vietnamese), which its publisher
+lists as CC BY 4.0. Its transcripts were re-labelled with the ChunkFormer ASR model (khanhld/chunkformer-large-vie).
+https://creativecommons.org/licenses/by-nc-sa/4.0/  -- non-commercial use, attribution, share-alike.
+
+Third-party components
+----------------------
+- onnx/campplus.onnx: CAM++ speaker embedding model from 3D-Speaker (Alibaba), as packaged in FunAudioLLM CosyVoice. Apache License 2.0.
+- web/vi_normalize.js: JavaScript port of misaki.vi_cleaner (hexgrad/misaki). Apache License 2.0.
+- web/ort/: ONNX Runtime Web 1.20.1 (Microsoft). MIT License.
+- web/vendor/three.module.min.js: three.js r160 (three.js authors). MIT License.
+- Python text normalisation uses the misaki package (Apache License 2.0) and vietnam-number.
