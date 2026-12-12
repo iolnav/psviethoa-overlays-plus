@@ -1,0 +1,92 @@
+========================================================================
+PSVIETHOA OVERLAYS PLUS v1.0.0-beta — HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG TRÊN PS5
+(Dịch Game Offline/Online AI · Thuyết Minh 30 Giọng AI · OSD · Quạt · Cheat)
+========================================================================
+
+1. YÊU CẦU HỆ THỐNG
+-------------------
+- Máy PS5 Fat / PS5 Slim / PS5 Pro đã Jailbreak (chạy elfldr cổng 9021 + kstuff).
+- Không yêu cầu etaHEN, không cần capture card, không cần bật PC hay app trung gian.
+- Điện thoại hoặc máy tính bắt chung mạng Wi-Fi / LAN với PS5 để quét mã QR cấu hình.
+
+2. CÀI ĐẶT LẦN ĐẦU (CHỈ CẦN CHÉP DỮ LIỆU 1 LẦN VÀO Ổ CỨNG PS5)
+--------------------------------------------------------------
+Bước 1: Mở FTP trên PS5 (mặc định cổng 2121).
+Bước 2: Dùng FileZilla hoặc WinSCP (chọn chế độ truyền Binary / Nhị phân) kết nối
+        vào IP của PS5, mở thư mục `/data/` và chép NGUYÊN thư mục `thuyetminh`
+        trong gói tải về vào `/data/` sao cho đúng cấu trúc:
+          /data/thuyetminh/tm_engine.elf
+          /data/thuyetminh/models/ocr/det.ort, rec.ort
+          /data/thuyetminh/models/tts/... (các model giọng đọc AI 24kHz)
+          /data/thuyetminh/viethoa/...    (224 hồ sơ game + 14 gói .vhbin Việt hóa sẵn)
+
+Bước 3: Gửi file `psvh_overlay.elf` vào cổng `9021` (elfldr) của PS5:
+        - Cách 1: Dùng phần mềm NetCat GUI / PS5 Payload Sender trên điện thoại hoặc PC.
+        - Cách 2 (PowerShell trên Windows — thay 192.168.1.100 bằng IP PS5 của bạn):
+          $c = New-Object Net.Sockets.TcpClient("192.168.1.100", 9021); $b = [IO.File]::ReadAllBytes(".\psvh_overlay.elf"); $c.GetStream().Write($b, 0, $b.Length); $c.Close()
+
+Bước 4: Sau khi gửi `psvh_overlay.elf`:
+        - Overlay tự động kích hoạt tiến trình ngầm `tm_engine.elf` (không cần gửi 2 file).
+        - Khi vào game, góc phải màn hình TV sẽ hiện **Mã QR** trong 24 giây:
+          quét mã QR bằng camera điện thoại (hoặc mở trình duyệt vào
+          `http://<IP-PS5>:8386/#translate`) để cấu hình.
+
+3. HƯỚNG DẪN SỬ DỤNG TRÊN ĐIỆN THOẠI / TRÌNH DUYỆT (http://<IP-PS5>:8386)
+------------------------------------------------------------------------
+A. Tab "Dịch game" (#translate):
+   - Hồ sơ game (224 game): Mặc định để "Tự động theo mã đĩa (PPSA / CUSA)" — khi bạn
+     mở game (ví dụ God of War Ragnarök PPSA08330, Stellar Blade PPSA13197, Wolverine,
+     GTA VI...), PS5 tự nhận diện và nạp ngay gói Việt hóa (.vhbin) + từ điển xưng hô
+     nhân vật của game đó.
+   - 14 bộ Việt hóa Offline đi kèm sẵn (916.629 câu, khớp < 0.05 ms không cần mạng):
+     God of War Ragnarök (41.739 câu), GTA VI (629.280 câu), Call of Duty: MW4 (43.380),
+     Marvel's Spider-Man Remastered (42.777), Marvel's Wolverine (38.131),
+     Spider-Man: Miles Morales (21.985), Dying Light: The Beast (21.715),
+     Far Cry 4 (17.236), Far Cry 3 (14.794), Stellar Blade (12.303),
+     Split Fiction (11.160), Onimusha (8.885), It Takes Two (8.145),
+     Alan Wake Remastered (5.099) + 270 câu Menu UI phổ biến mọi game.
+   - Tải thêm file Việt hóa riêng (.tsv): Bấm nút "Tải file .tsv" để nạp thêm bất kỳ bộ
+     câu song ngữ nào (mỗi dòng: `Câu gốc<TAB>Câu tiếng Việt`).
+   - Cấu hình AI Online (dịch bù câu chưa có trong gói offline):
+     + Hỗ trợ Google Gemini (khuyên dùng `gemini-3.5-flash-lite`), Groq Cloud,
+       DeepSeek / OpenAI / OpenRouter, hoặc Google Free (miễn phí không cần key).
+     + Dán API Key trên điện thoại -> bấm "Lưu cấu hình dịch & API key". Key được lưu
+       trực tiếp vào `/data/thuyetminh/config.ini` trên PS5. Mọi câu AI đã dịch đều tự
+       lưu cache offline vào `/data/thuyetminh/cache/<game_id>.tsv` để lần sau hiện ngay.
+   - Phụ đề tiếng Việt trên TV:
+     + Tuỳ chỉnh cỡ chữ, màu chữ, độ đậm nền.
+     + Bật "Đè trực tiếp lên hộp chữ gốc" để hộp nền ôm gọn đúng bằng dòng chữ Việt hóa
+       ngay tại vị trí phụ đề gốc, hoặc tắt để hiện ở thanh đáy màn hình.
+
+B. Tab "Thuyết minh" (#tm):
+   - Công tắc tổng góc phải: Tắt khi không dùng để đóng hẳn `tm_engine.elf` (0% CPU/RAM).
+   - 3 Chế độ thuyết minh nhanh (chạm 1 lần):
+     1. "Game đã sẵn tiếng Việt (0 ms)": Dành cho game đã cài patch Việt hóa sẵn — đọc
+        thẳng chữ tiếng Việt trên màn hình ra giọng nói, tự ẩn hộp phụ đề đè.
+     2. "Thuyết minh kèm dịch game": Vừa hiện phụ đề tiếng Việt trên TV vừa đọc giọng AI.
+     3. "Chỉ hiện phụ đề dịch": Chỉ hiện chữ tiếng Việt trên TV, tắt phát giọng đọc.
+   - Vùng đọc chữ: Vào trong game để hiện ảnh màn hình thực tế 16:9, kéo khung bao quanh
+     vùng hiện phụ đề của game rồi bấm "Lưu vùng" (và bật công tắc "Quét và nhận dạng
+     chữ trên màn hình tự động").
+   - 30 Giọng đọc AI 24kHz: Lọc theo Kokoro, Trà Đá (có giọng Miền Nam / Review Phim /
+     Kể Chuyện), Piper VITS, VieNeu Stream; chỉnh tốc độ đọc 100%–250% và âm lượng.
+
+4. PHÍM TẮT TAY CẦM DUALSENSE NGAY TRONG GAME
+---------------------------------------------
+- Giữ L1 + R1 (~0.6 giây) : Mở / đóng Menu PSVietHoa trên màn hình TV (tay cầm tự khóa
+                            không làm nhân vật trong game di chuyển khi đang mở menu).
+- L2 / R2                 : Chuyển nhanh giữa 4 tab: Tổng quan · Dịch game · Thuyết minh · Cheat.
+- D-Pad Lên / Xuống       : Di chuyển con trỏ trong menu.
+- Nút × hoặc Trái / Phải  : Bật / tắt tuỳ chọn hoặc đổi chế độ, cỡ chữ, tốc độ đọc.
+- Nút ○                   : Quay về Tổng quan hoặc đóng menu (cũng dùng để đóng nhanh thẻ QR).
+- Chỉnh khung vùng đọc trực tiếp trên TV (chọn trong menu hoặc giữ L3 + R3 khoảng 1 giây):
+    + D-Pad               : Di chuyển khung vùng đọc
+    + Giữ R2 + D-Pad      : Thay đổi kích thước rộng / cao của khung
+    + L1 / R1             : Chuyển đổi giữa các vùng đọc
+    + △ Thêm vùng  ·  □ Xoá vùng  ·  × Lưu vùng  ·  ○ Huỷ
+
+5. GIẤY PHÉP PHI THƯƠNG MẠI
+---------------------------
+Mã nguồn phát hành theo giấy phép GPL-3.0-or-later. Các mô hình VieSVTR (CC BY-NC 4.0)
+và Trà Đá TTS (CC BY-NC-SA 4.0) chỉ sử dụng cho mục đích phi thương mại và giữ nguyên
+tệp ghi công LICENSE đi kèm trong thư mục `models/`.

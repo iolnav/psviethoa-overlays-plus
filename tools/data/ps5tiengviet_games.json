@@ -1,0 +1,2017 @@
+{
+  "total": 211,
+  "vh_count": 76,
+  "vh_games": [
+    {
+      "name": "007 First Light",
+      "vh": true,
+      "kind": "Hành động · Gián điệp",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "A Way Out",
+      "vh": true,
+      "kind": "Phiêu lưu hành động · Vượt ngục co-op",
+      "scope": "Có thoại cốt truyện, phụ đề phim cắt cảnh, giao diện và menu.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Assassin’s Creed Black Flag Resynced",
+      "vh": true,
+      "kind": "Hành động · Phiêu lưu",
+      "scope": "Có dữ liệu thoại và giao diện của Black Flag Resynced. Bộ câu dành riêng cho bản Resynced.",
+      "source": "Nguồn Việt hóa: Dịch AI."
+    },
+    {
+      "name": "Assassin's Creed Odyssey",
+      "vh": true,
+      "kind": "Nhập vai · Hành động",
+      "scope": "Có thoại và văn bản của game chính, hai DLC, Lost Tales of Greece và Discovery Tour. Mặc định theo Kassandra; chơi Alexios thì gõ tên game \"AC Odyssey Alexios\".",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Assassin's Creed Origins",
+      "vh": true,
+      "kind": "Hành động · Phiêu lưu",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Assassin's Creed Shadows",
+      "vh": true,
+      "kind": "Hành động · Lịch sử Nhật",
+      "scope": "Có thoại, tài liệu Codex, nhiệm vụ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Assassin's Creed Valhalla",
+      "vh": true,
+      "kind": "Nhập vai hành động · Lịch sử",
+      "scope": "Có thoại, tài liệu, nhiệm vụ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Baldur’s Gate 3",
+      "vh": true,
+      "kind": "Nhập vai",
+      "scope": "Có bộ câu Việt hóa được khoảng 70%.",
+      "source": "Nguồn Việt hóa: Dịch AI."
+    },
+    {
+      "name": "Batman: Arkham Knight",
+      "vh": true,
+      "kind": "Hành động thế giới mở",
+      "scope": "Có thoại, tiểu sử, câu đố và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Black Myth: Wukong",
+      "vh": true,
+      "kind": "Hành động · Thần thoại",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: nhoclesnar."
+    },
+    {
+      "name": "Bloodborne",
+      "vh": true,
+      "kind": "Nhập vai hành động · Kinh dị Gothic",
+      "scope": "Có thoại, The Old Hunters, mô tả vật phẩm, Blood Gem, tin nhắn và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty 4: Modern Warfare",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, giao diện Multiplayer và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Black Ops",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự · Chiến tranh Lạnh",
+      "scope": "Có thoại chiến dịch, giao diện Multiplayer, Zombies và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Black Ops II",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, giao diện Multiplayer, Zombies và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Infinite Warfare",
+      "vh": true,
+      "kind": "Bắn súng viễn tưởng",
+      "scope": "Có thoại, nhiệm vụ, vũ khí và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 2 Campaign Remastered",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, Spec Ops, giao diện Multiplayer và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 2019",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, Spec Ops, giao diện Multiplayer và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 3",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, Special Ops, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 4",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có dữ liệu thoại, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: durmuskaracacc (Dịch AI)."
+    },
+    {
+      "name": "Call of Duty: World at War",
+      "vh": true,
+      "kind": "Bắn súng · Thế chiến 2",
+      "scope": "Có thoại chiến dịch, Zombies, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "CONTROL Resonant",
+      "vh": true,
+      "kind": "Hành động · Siêu nhiên",
+      "scope": "Có thoại, hồ sơ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Crimson Desert",
+      "vh": true,
+      "kind": "Hành động · Kỳ ảo",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: Doreeamon."
+    },
+    {
+      "name": "Dark Souls III",
+      "vh": true,
+      "kind": "Soulslike · Kỳ ảo u tối",
+      "scope": "Có thoại, mô tả vật phẩm, vũ khí, phép, tin nhắn và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Death Stranding",
+      "vh": true,
+      "kind": "Khoa học viễn tưởng",
+      "scope": "Có thoại Director's Cut, email, phỏng vấn, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Death Stranding 2",
+      "vh": true,
+      "kind": "Phiêu lưu · Khoa học viễn tưởng",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: Dịch AI."
+    },
+    {
+      "name": "Detroit: Become Human",
+      "vh": true,
+      "kind": "Phiêu lưu · Khoa học viễn tưởng",
+      "scope": "Có thoại Connor, Kara, Markus, lựa chọn, sơ đồ cốt truyện, tạp chí và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Diablo IV",
+      "vh": true,
+      "kind": "Nhập vai hành động",
+      "scope": "Có thoại, nhiệm vụ, vật phẩm, kỹ năng, phụ tố và giao diện (đến Vessel of Hatred và các mùa).",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Elden Ring",
+      "vh": true,
+      "kind": "Nhập vai · Kỳ ảo",
+      "scope": "Có dữ liệu thoại, vật phẩm, hướng dẫn và giao diện của game gốc cùng Shadow of the Erdtree. Một số mục chưa có bản dịch đối ứng.",
+      "source": "Nguồn Việt hóa: MVH."
+    },
+    {
+      "name": "Far Cry 3",
+      "vh": true,
+      "kind": "Bắn súng · Thế giới mở",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Far Cry 3 Blood Dragon",
+      "vh": true,
+      "kind": "Bắn súng · Thế giới mở · Hài nhại thập niên 80",
+      "scope": "Có thoại, nhiệm vụ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Far Cry 4",
+      "vh": true,
+      "kind": "Bắn súng · Thế giới mở",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Far Cry 6",
+      "vh": true,
+      "kind": "Hành động · Thế giới mở",
+      "scope": "Có thoại, nhiệm vụ, DLC Vaas, Pagan, Joseph, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Ghost of Tsushima",
+      "vh": true,
+      "kind": "Hành động phiêu lưu samurai, kháng chiến chống quân Mông Cổ",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Ghost of Yōtei",
+      "vh": true,
+      "kind": "Hành động · Phiêu lưu",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: PSViethoa."
+    },
+    {
+      "name": "God of War / Ragnarök",
+      "vh": true,
+      "kind": "Hành động · Thần thoại",
+      "scope": "Bản Việt hóa dành cho Ragnarök. Chưa có bộ câu sẵn cho God of War (2018).",
+      "source": "Nguồn Việt hóa: YoungKing."
+    },
+    {
+      "name": "Grand Theft Auto V",
+      "vh": true,
+      "kind": "Hành động · Thế giới mở",
+      "scope": "Có một phần thoại và văn bản. Những câu chưa có dùng cách dịch bạn đã chọn.",
+      "source": "Nguồn Việt hóa: GameTiengViet.Com."
+    },
+    {
+      "name": "Grand Theft Auto VI",
+      "vh": true,
+      "kind": "Hành động tội phạm thế giới mở, hiện đại, châm biếm xã hội Mỹ",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "GTA 6 chửi nhẹ",
+      "vh": true,
+      "kind": "",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "Hades II",
+      "vh": true,
+      "kind": "Roguelike · Thần thoại Hy Lạp",
+      "scope": "Có thoại mọi nhân vật, Ân Phước, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Hitman: World of Assassination",
+      "vh": true,
+      "kind": "Lén lút · Ám sát",
+      "scope": "Có thoại nhân vật, briefing của Diana, thử thách, vật phẩm và giao diện (chưa có phụ đề phim cắt cảnh).",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Horizon Forbidden West",
+      "vh": true,
+      "kind": "Nhập vai hành động · Thế giới mở",
+      "scope": "Có thoại, Burning Shores, nhiệm vụ, vật phẩm, kỹ năng và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Horizon Zero Dawn Remastered",
+      "vh": true,
+      "kind": "Khoa học viễn tưởng",
+      "scope": "Có thoại, bản mở rộng The Frozen Wilds, nhật ký, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM, Kyozx rà soát."
+    },
+    {
+      "name": "It Takes Two",
+      "vh": true,
+      "kind": "Phiêu lưu giải đố phối hợp hai người, hài gia đình",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Kingdom Come: Deliverance",
+      "vh": true,
+      "kind": "Nhập vai trung cổ",
+      "scope": "Có thoại, sách, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Lies of P",
+      "vh": true,
+      "kind": "Soulslike · Gothic",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "Like a Dragon (Yakuza)",
+      "vh": true,
+      "kind": "Hành động · Băng đảng",
+      "scope": "Có thoại, nhiệm vụ phụ và văn bản của Yakuza: Like a Dragon.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Mafia II",
+      "vh": true,
+      "kind": "Hành động · Xã hội đen thập niên 40-50",
+      "scope": "Có thoại, nhiệm vụ, tạp chí và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Mafia III",
+      "vh": true,
+      "kind": "Hành động · Xã hội đen 1968",
+      "scope": "Có thoại, hồ sơ, nhiệm vụ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Mafia: Definitive Edition",
+      "vh": true,
+      "kind": "Hành động · Xã hội đen thập niên 30",
+      "scope": "Có thoại, báo chí, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Mafia: The Old Country",
+      "vh": true,
+      "kind": "Hành động · Băng đảng",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "Marvel's Guardians of the Galaxy",
+      "vh": true,
+      "kind": "Hành động · Siêu anh hùng vũ trụ",
+      "scope": "Có thoại cả nhóm, Hội Ý, bài hát, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Marvel's Spider-Man Remastered",
+      "vh": true,
+      "kind": "Hành động · Siêu anh hùng",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Marvel's Spider-Man: Miles Morales",
+      "vh": true,
+      "kind": "Hành động · Siêu anh hùng",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Marvel’s Wolverine",
+      "vh": true,
+      "kind": "Hành động siêu anh hùng, dị nhân và công nghệ, truy tìm quá khứ",
+      "scope": "Có dữ liệu thoại, kỹ năng và giao diện.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Metro Exodus",
+      "vh": true,
+      "kind": "Bắn súng · Sinh tồn · Hậu tận thế",
+      "scope": "Có thoại, ghi chép, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Metro: Last Light",
+      "vh": true,
+      "kind": "Bắn súng · Hậu tận thế",
+      "scope": "Có thoại, nhật ký, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Onimusha: Way of the Sword",
+      "vh": true,
+      "kind": "Kiếm thuật samurai Nhật, giả tưởng đen tối, săn quỷ",
+      "scope": "Có dữ liệu thoại, phụ đề cutscene, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "REANIMAL",
+      "vh": true,
+      "kind": "Kinh dị · Phiêu lưu",
+      "scope": "Có thoại, hướng dẫn và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "vh": true,
+      "kind": "Phiêu lưu · Viễn Tây",
+      "scope": "Thoại NPC và hội thoại môi trường từ HearTell. Chưa bao gồm toàn bộ cốt truyện, thư và menu.",
+      "source": "Nguồn Việt hóa: hoangphu445566 (HearTell 2.0)."
+    },
+    {
+      "name": "Resident Evil 0",
+      "vh": true,
+      "kind": "Kinh dị sinh tồn",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Resident Evil 2",
+      "vh": true,
+      "kind": "Kinh dị sinh tồn",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Resident Evil Village",
+      "vh": true,
+      "kind": "Kinh dị · Sinh tồn",
+      "scope": "Có dữ liệu thoại, hồ sơ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Rise of the Tomb Raider",
+      "vh": true,
+      "kind": "Phiêu lưu · Hành động",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Sackboy: A Big Adventure",
+      "vh": true,
+      "kind": "Phiêu lưu nền tảng · Gia đình",
+      "scope": "Có thoại, màn chơi, trang phục, cửa hàng và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Sekiro: Shadows Die Twice",
+      "vh": true,
+      "kind": "Hành động · Samurai",
+      "scope": "Có thoại, mô tả vật phẩm, kỹ năng, tin nhắn và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Shadow of the Tomb Raider",
+      "vh": true,
+      "kind": "Phiêu lưu · Hành động",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Silent Hill Townfall",
+      "vh": true,
+      "kind": "Kinh dị tâm lý",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Split Fiction",
+      "vh": true,
+      "kind": "Phiêu lưu · Hợp tác",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Stellar Blade",
+      "vh": true,
+      "kind": "Hành động · Khoa học viễn tưởng",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: Dịch AI."
+    },
+    {
+      "name": "The Blood of Dawnwalker",
+      "vh": true,
+      "kind": "Nhập vai hành động giả tưởng đen tối, ma cà rồng thời trung cổ",
+      "scope": "Có phần lớn thoại và giao diện. Một số mục chưa có câu Anh đối ứng.",
+      "source": "Nguồn Việt hóa: Juwnr."
+    },
+    {
+      "name": "The Callisto Protocol",
+      "vh": true,
+      "kind": "Kinh dị sinh tồn · Viễn tưởng",
+      "scope": "Có thoại, hồ sơ dữ liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "The Last of Us Part 1",
+      "vh": true,
+      "kind": "Hành động · Sinh tồn",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "The Witcher 3",
+      "vh": true,
+      "kind": "Nhập vai · Kỳ ảo",
+      "scope": "Có dữ liệu thoại, lựa chọn hội thoại, sách, nhật ký và giao diện.",
+      "source": "Nguồn Việt hóa: superpan3000."
+    },
+    {
+      "name": "Tomb Raider",
+      "vh": true,
+      "kind": "Hành động · Phiêu lưu · Sinh tồn",
+      "scope": "Có thoại, nhật ký, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Tropico 5",
+      "vh": true,
+      "kind": "Mô phỏng · Xây dựng · Hài châm biếm",
+      "scope": "Có thoại, nhiệm vụ, công trình, sắc lệnh và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Wo Long: Fallen Dynasty",
+      "vh": true,
+      "kind": "Hành động nhập vai, giả tưởng đen tối thời Tam Quốc",
+      "scope": "Có thoại, phụ đề phim, nhiệm vụ, vật phẩm, Chú Thuật và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    }
+  ],
+  "all": [
+    {
+      "name": "007 First Light",
+      "vh": true,
+      "kind": "Hành động · Gián điệp",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "A Way Out",
+      "vh": true,
+      "kind": "Phiêu lưu hành động · Vượt ngục co-op",
+      "scope": "Có thoại cốt truyện, phụ đề phim cắt cảnh, giao diện và menu.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Assassin’s Creed Black Flag Resynced",
+      "vh": true,
+      "kind": "Hành động · Phiêu lưu",
+      "scope": "Có dữ liệu thoại và giao diện của Black Flag Resynced. Bộ câu dành riêng cho bản Resynced.",
+      "source": "Nguồn Việt hóa: Dịch AI."
+    },
+    {
+      "name": "Assassin's Creed Odyssey",
+      "vh": true,
+      "kind": "Nhập vai · Hành động",
+      "scope": "Có thoại và văn bản của game chính, hai DLC, Lost Tales of Greece và Discovery Tour. Mặc định theo Kassandra; chơi Alexios thì gõ tên game \"AC Odyssey Alexios\".",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Assassin's Creed Origins",
+      "vh": true,
+      "kind": "Hành động · Phiêu lưu",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Assassin's Creed Shadows",
+      "vh": true,
+      "kind": "Hành động · Lịch sử Nhật",
+      "scope": "Có thoại, tài liệu Codex, nhiệm vụ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Assassin's Creed Valhalla",
+      "vh": true,
+      "kind": "Nhập vai hành động · Lịch sử",
+      "scope": "Có thoại, tài liệu, nhiệm vụ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Baldur’s Gate 3",
+      "vh": true,
+      "kind": "Nhập vai",
+      "scope": "Có bộ câu Việt hóa được khoảng 70%.",
+      "source": "Nguồn Việt hóa: Dịch AI."
+    },
+    {
+      "name": "Batman: Arkham Knight",
+      "vh": true,
+      "kind": "Hành động thế giới mở",
+      "scope": "Có thoại, tiểu sử, câu đố và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Black Myth: Wukong",
+      "vh": true,
+      "kind": "Hành động · Thần thoại",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: nhoclesnar."
+    },
+    {
+      "name": "Bloodborne",
+      "vh": true,
+      "kind": "Nhập vai hành động · Kinh dị Gothic",
+      "scope": "Có thoại, The Old Hunters, mô tả vật phẩm, Blood Gem, tin nhắn và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty 4: Modern Warfare",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, giao diện Multiplayer và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Black Ops",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự · Chiến tranh Lạnh",
+      "scope": "Có thoại chiến dịch, giao diện Multiplayer, Zombies và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Black Ops II",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, giao diện Multiplayer, Zombies và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Infinite Warfare",
+      "vh": true,
+      "kind": "Bắn súng viễn tưởng",
+      "scope": "Có thoại, nhiệm vụ, vũ khí và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 2 Campaign Remastered",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, Spec Ops, giao diện Multiplayer và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 2019",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, Spec Ops, giao diện Multiplayer và vũ khí.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 3",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có thoại chiến dịch, Special Ops, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Call of Duty: Modern Warfare 4",
+      "vh": true,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "Có dữ liệu thoại, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: durmuskaracacc (Dịch AI)."
+    },
+    {
+      "name": "Call of Duty: World at War",
+      "vh": true,
+      "kind": "Bắn súng · Thế chiến 2",
+      "scope": "Có thoại chiến dịch, Zombies, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "CONTROL Resonant",
+      "vh": true,
+      "kind": "Hành động · Siêu nhiên",
+      "scope": "Có thoại, hồ sơ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Crimson Desert",
+      "vh": true,
+      "kind": "Hành động · Kỳ ảo",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: Doreeamon."
+    },
+    {
+      "name": "Dark Souls III",
+      "vh": true,
+      "kind": "Soulslike · Kỳ ảo u tối",
+      "scope": "Có thoại, mô tả vật phẩm, vũ khí, phép, tin nhắn và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Death Stranding",
+      "vh": true,
+      "kind": "Khoa học viễn tưởng",
+      "scope": "Có thoại Director's Cut, email, phỏng vấn, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Death Stranding 2",
+      "vh": true,
+      "kind": "Phiêu lưu · Khoa học viễn tưởng",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: Dịch AI."
+    },
+    {
+      "name": "Detroit: Become Human",
+      "vh": true,
+      "kind": "Phiêu lưu · Khoa học viễn tưởng",
+      "scope": "Có thoại Connor, Kara, Markus, lựa chọn, sơ đồ cốt truyện, tạp chí và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Diablo IV",
+      "vh": true,
+      "kind": "Nhập vai hành động",
+      "scope": "Có thoại, nhiệm vụ, vật phẩm, kỹ năng, phụ tố và giao diện (đến Vessel of Hatred và các mùa).",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Elden Ring",
+      "vh": true,
+      "kind": "Nhập vai · Kỳ ảo",
+      "scope": "Có dữ liệu thoại, vật phẩm, hướng dẫn và giao diện của game gốc cùng Shadow of the Erdtree. Một số mục chưa có bản dịch đối ứng.",
+      "source": "Nguồn Việt hóa: MVH."
+    },
+    {
+      "name": "Far Cry 3",
+      "vh": true,
+      "kind": "Bắn súng · Thế giới mở",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Far Cry 3 Blood Dragon",
+      "vh": true,
+      "kind": "Bắn súng · Thế giới mở · Hài nhại thập niên 80",
+      "scope": "Có thoại, nhiệm vụ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Far Cry 4",
+      "vh": true,
+      "kind": "Bắn súng · Thế giới mở",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Far Cry 6",
+      "vh": true,
+      "kind": "Hành động · Thế giới mở",
+      "scope": "Có thoại, nhiệm vụ, DLC Vaas, Pagan, Joseph, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Ghost of Tsushima",
+      "vh": true,
+      "kind": "Hành động phiêu lưu samurai, kháng chiến chống quân Mông Cổ",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Ghost of Yōtei",
+      "vh": true,
+      "kind": "Hành động · Phiêu lưu",
+      "scope": "Có dữ liệu thoại và văn bản trong game.",
+      "source": "Nguồn Việt hóa: PSViethoa."
+    },
+    {
+      "name": "God of War / Ragnarök",
+      "vh": true,
+      "kind": "Hành động · Thần thoại",
+      "scope": "Bản Việt hóa dành cho Ragnarök. Chưa có bộ câu sẵn cho God of War (2018).",
+      "source": "Nguồn Việt hóa: YoungKing."
+    },
+    {
+      "name": "Grand Theft Auto V",
+      "vh": true,
+      "kind": "Hành động · Thế giới mở",
+      "scope": "Có một phần thoại và văn bản. Những câu chưa có dùng cách dịch bạn đã chọn.",
+      "source": "Nguồn Việt hóa: GameTiengViet.Com."
+    },
+    {
+      "name": "Grand Theft Auto VI",
+      "vh": true,
+      "kind": "Hành động tội phạm thế giới mở, hiện đại, châm biếm xã hội Mỹ",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "GTA 6 chửi nhẹ",
+      "vh": true,
+      "kind": "",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "Hades II",
+      "vh": true,
+      "kind": "Roguelike · Thần thoại Hy Lạp",
+      "scope": "Có thoại mọi nhân vật, Ân Phước, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Hitman: World of Assassination",
+      "vh": true,
+      "kind": "Lén lút · Ám sát",
+      "scope": "Có thoại nhân vật, briefing của Diana, thử thách, vật phẩm và giao diện (chưa có phụ đề phim cắt cảnh).",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Horizon Forbidden West",
+      "vh": true,
+      "kind": "Nhập vai hành động · Thế giới mở",
+      "scope": "Có thoại, Burning Shores, nhiệm vụ, vật phẩm, kỹ năng và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Horizon Zero Dawn Remastered",
+      "vh": true,
+      "kind": "Khoa học viễn tưởng",
+      "scope": "Có thoại, bản mở rộng The Frozen Wilds, nhật ký, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM, Kyozx rà soát."
+    },
+    {
+      "name": "It Takes Two",
+      "vh": true,
+      "kind": "Phiêu lưu giải đố phối hợp hai người, hài gia đình",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Kingdom Come: Deliverance",
+      "vh": true,
+      "kind": "Nhập vai trung cổ",
+      "scope": "Có thoại, sách, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Lies of P",
+      "vh": true,
+      "kind": "Soulslike · Gothic",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "Like a Dragon (Yakuza)",
+      "vh": true,
+      "kind": "Hành động · Băng đảng",
+      "scope": "Có thoại, nhiệm vụ phụ và văn bản của Yakuza: Like a Dragon.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Mafia II",
+      "vh": true,
+      "kind": "Hành động · Xã hội đen thập niên 40-50",
+      "scope": "Có thoại, nhiệm vụ, tạp chí và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Mafia III",
+      "vh": true,
+      "kind": "Hành động · Xã hội đen 1968",
+      "scope": "Có thoại, hồ sơ, nhiệm vụ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Mafia: Definitive Edition",
+      "vh": true,
+      "kind": "Hành động · Xã hội đen thập niên 30",
+      "scope": "Có thoại, báo chí, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Mafia: The Old Country",
+      "vh": true,
+      "kind": "Hành động · Băng đảng",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": ""
+    },
+    {
+      "name": "Marvel's Guardians of the Galaxy",
+      "vh": true,
+      "kind": "Hành động · Siêu anh hùng vũ trụ",
+      "scope": "Có thoại cả nhóm, Hội Ý, bài hát, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Marvel's Spider-Man Remastered",
+      "vh": true,
+      "kind": "Hành động · Siêu anh hùng",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Marvel's Spider-Man: Miles Morales",
+      "vh": true,
+      "kind": "Hành động · Siêu anh hùng",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Marvel’s Wolverine",
+      "vh": true,
+      "kind": "Hành động siêu anh hùng, dị nhân và công nghệ, truy tìm quá khứ",
+      "scope": "Có dữ liệu thoại, kỹ năng và giao diện.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Metro Exodus",
+      "vh": true,
+      "kind": "Bắn súng · Sinh tồn · Hậu tận thế",
+      "scope": "Có thoại, ghi chép, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Metro: Last Light",
+      "vh": true,
+      "kind": "Bắn súng · Hậu tận thế",
+      "scope": "Có thoại, nhật ký, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Onimusha: Way of the Sword",
+      "vh": true,
+      "kind": "Kiếm thuật samurai Nhật, giả tưởng đen tối, săn quỷ",
+      "scope": "Có dữ liệu thoại, phụ đề cutscene, nhiệm vụ và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "REANIMAL",
+      "vh": true,
+      "kind": "Kinh dị · Phiêu lưu",
+      "scope": "Có thoại, hướng dẫn và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "vh": true,
+      "kind": "Phiêu lưu · Viễn Tây",
+      "scope": "Thoại NPC và hội thoại môi trường từ HearTell. Chưa bao gồm toàn bộ cốt truyện, thư và menu.",
+      "source": "Nguồn Việt hóa: hoangphu445566 (HearTell 2.0)."
+    },
+    {
+      "name": "Resident Evil 0",
+      "vh": true,
+      "kind": "Kinh dị sinh tồn",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Resident Evil 2",
+      "vh": true,
+      "kind": "Kinh dị sinh tồn",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Resident Evil Village",
+      "vh": true,
+      "kind": "Kinh dị · Sinh tồn",
+      "scope": "Có dữ liệu thoại, hồ sơ, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Rise of the Tomb Raider",
+      "vh": true,
+      "kind": "Phiêu lưu · Hành động",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Sackboy: A Big Adventure",
+      "vh": true,
+      "kind": "Phiêu lưu nền tảng · Gia đình",
+      "scope": "Có thoại, màn chơi, trang phục, cửa hàng và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Sekiro: Shadows Die Twice",
+      "vh": true,
+      "kind": "Hành động · Samurai",
+      "scope": "Có thoại, mô tả vật phẩm, kỹ năng, tin nhắn và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Shadow of the Tomb Raider",
+      "vh": true,
+      "kind": "Phiêu lưu · Hành động",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Silent Hill Townfall",
+      "vh": true,
+      "kind": "Kinh dị tâm lý",
+      "scope": "Có thoại, tài liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Split Fiction",
+      "vh": true,
+      "kind": "Phiêu lưu · Hợp tác",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "Stellar Blade",
+      "vh": true,
+      "kind": "Hành động · Khoa học viễn tưởng",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: Dịch AI."
+    },
+    {
+      "name": "The Blood of Dawnwalker",
+      "vh": true,
+      "kind": "Nhập vai hành động giả tưởng đen tối, ma cà rồng thời trung cổ",
+      "scope": "Có phần lớn thoại và giao diện. Một số mục chưa có câu Anh đối ứng.",
+      "source": "Nguồn Việt hóa: Juwnr."
+    },
+    {
+      "name": "The Callisto Protocol",
+      "vh": true,
+      "kind": "Kinh dị sinh tồn · Viễn tưởng",
+      "scope": "Có thoại, hồ sơ dữ liệu, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "The Last of Us Part 1",
+      "vh": true,
+      "kind": "Hành động · Sinh tồn",
+      "scope": "Có bộ câu Việt hóa sẵn để đối chiếu khi dịch.",
+      "source": "Nguồn Việt hóa: PSVIETHOA.COM."
+    },
+    {
+      "name": "The Witcher 3",
+      "vh": true,
+      "kind": "Nhập vai · Kỳ ảo",
+      "scope": "Có dữ liệu thoại, lựa chọn hội thoại, sách, nhật ký và giao diện.",
+      "source": "Nguồn Việt hóa: superpan3000."
+    },
+    {
+      "name": "Tomb Raider",
+      "vh": true,
+      "kind": "Hành động · Phiêu lưu · Sinh tồn",
+      "scope": "Có thoại, nhật ký, vật phẩm và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Tropico 5",
+      "vh": true,
+      "kind": "Mô phỏng · Xây dựng · Hài châm biếm",
+      "scope": "Có thoại, nhiệm vụ, công trình, sắc lệnh và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "Wo Long: Fallen Dynasty",
+      "vh": true,
+      "kind": "Hành động nhập vai, giả tưởng đen tối thời Tam Quốc",
+      "scope": "Có thoại, phụ đề phim, nhiệm vụ, vật phẩm, Chú Thuật và giao diện.",
+      "source": "Nguồn Việt hóa: Kyozx."
+    },
+    {
+      "name": "A Plague Tale: Innocence",
+      "vh": false,
+      "kind": "Phiêu lưu · Lén lút · Sinh tồn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "A Plague Tale: Requiem",
+      "vh": false,
+      "kind": "Phiêu lưu · Lén lút · Chính kịch",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Alan Wake 2",
+      "vh": false,
+      "kind": "Kinh dị tâm lý",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Alone in the Dark",
+      "vh": false,
+      "kind": "Kinh dị · Phiêu lưu",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Armored Core VI: Fires of Rubicon",
+      "vh": false,
+      "kind": "Hành động · Mech",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin’s Creed",
+      "vh": false,
+      "kind": "Lịch sử",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin's Creed Brotherhood",
+      "vh": false,
+      "kind": "Hành động · Rome thời Phục Hưng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin's Creed II",
+      "vh": false,
+      "kind": "Hành động · Lịch sử Phục Hưng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin's Creed III",
+      "vh": false,
+      "kind": "Hành động · Cách mạng Mỹ",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin’s Creed IV: Black Flag",
+      "vh": false,
+      "kind": "Phiêu lưu hành động, hải tặc, lén lút, lịch sử giả tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin's Creed Mirage",
+      "vh": false,
+      "kind": "Hành động lén lút · Lịch sử",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin's Creed Revelations",
+      "vh": false,
+      "kind": "Hành động · Constantinople",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin's Creed Syndicate",
+      "vh": false,
+      "kind": "Hành động · London thời Victoria",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Assassin's Creed Unity",
+      "vh": false,
+      "kind": "Hành động · Cách mạng Pháp",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Atomic Heart",
+      "vh": false,
+      "kind": "Bắn súng · Liên Xô viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Avowed",
+      "vh": false,
+      "kind": "Nhập vai · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Batman: Arkham Asylum",
+      "vh": false,
+      "kind": "Hành động · Siêu anh hùng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Batman: Arkham City",
+      "vh": false,
+      "kind": "Hành động · Siêu anh hùng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Beyond: Two Souls",
+      "vh": false,
+      "kind": "Phiêu lưu · Kể chuyện",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "BioShock Infinite",
+      "vh": false,
+      "kind": "Bắn súng · Viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Borderlands 3",
+      "vh": false,
+      "kind": "Bắn súng · Hài hước",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Call of Duty: Black Ops 6",
+      "vh": false,
+      "kind": "Bắn súng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Call of Duty: Modern Warfare II",
+      "vh": false,
+      "kind": "Bắn súng · Quân sự",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Clair Obscur: Expedition 33",
+      "vh": false,
+      "kind": "Nhập vai theo lượt",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Control",
+      "vh": false,
+      "kind": "Hành động · Siêu nhiên · Bí ẩn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Cyberpunk 2077",
+      "vh": false,
+      "kind": "Nhập vai · Khoa học viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Days Gone",
+      "vh": false,
+      "kind": "Hậu tận thế · Biker",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dead Island 2",
+      "vh": false,
+      "kind": "Hành động nhập vai · Zombie · Hài đen",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dead Space",
+      "vh": false,
+      "kind": "Kinh dị sinh tồn · Khoa học viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Deathloop",
+      "vh": false,
+      "kind": "Bắn súng · Vòng lặp thời gian",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Demon's Souls",
+      "vh": false,
+      "kind": "Nhập vai hành động · Kỳ ảo đen tối",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Destiny 2",
+      "vh": false,
+      "kind": "Bắn súng · Khoa học viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Devil May Cry 5",
+      "vh": false,
+      "kind": "Hành động chặt chém",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dishonored 2",
+      "vh": false,
+      "kind": "Lén lút · Kỳ ảo steampunk",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Divinity: Original Sin 2",
+      "vh": false,
+      "kind": "Nhập vai · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Doom: The Dark Ages",
+      "vh": false,
+      "kind": "Bắn súng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dragon Age: Inquisition",
+      "vh": false,
+      "kind": "Nhập vai · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dragon Age: The Veilguard",
+      "vh": false,
+      "kind": "Nhập vai hành động · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dragon Ball Z: Kakarot",
+      "vh": false,
+      "kind": "Nhập vai hành động · Anime",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dragon Ball: Sparking! Zero",
+      "vh": false,
+      "kind": "Đối kháng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dragon Quest XI S: Echoes of an Elusive Age",
+      "vh": false,
+      "kind": "Nhập vai theo lượt · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dragon's Dogma 2",
+      "vh": false,
+      "kind": "Nhập vai hành động · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dying Light 2",
+      "vh": false,
+      "kind": "Hậu tận thế · Zombie",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Dying Light: The Beast",
+      "vh": false,
+      "kind": "Hành động · Sinh tồn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Fallout 4",
+      "vh": false,
+      "kind": "Nhập vai · Hậu tận thế",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Far Cry 5",
+      "vh": false,
+      "kind": "Hành động · Thế giới mở",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Final Fantasy IX",
+      "vh": false,
+      "kind": "Nhập vai · Kỳ ảo cổ điển",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Final Fantasy VII Rebirth",
+      "vh": false,
+      "kind": "Nhập vai hành động",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Final Fantasy VII Remake / Rebirth",
+      "vh": false,
+      "kind": "Nhập vai",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Final Fantasy X",
+      "vh": false,
+      "kind": "Nhập vai theo lượt · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Final Fantasy XII The Zodiac Age",
+      "vh": false,
+      "kind": "Nhập vai · Kỳ ảo chính trị",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Final Fantasy XV",
+      "vh": false,
+      "kind": "Nhập vai hành động · Kỳ ảo hiện đại",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Final Fantasy XVI",
+      "vh": false,
+      "kind": "Kỳ ảo · Nhập vai",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Forspoken",
+      "vh": false,
+      "kind": "Hành động · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Gears 5",
+      "vh": false,
+      "kind": "Bắn súng · Quân sự viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Ghostwire: Tokyo",
+      "vh": false,
+      "kind": "Hành động · Siêu nhiên Nhật Bản",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Gotham Knights",
+      "vh": false,
+      "kind": "Hành động · Siêu anh hùng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Hades",
+      "vh": false,
+      "kind": "Roguelike · Thần thoại Hy Lạp",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Halo Infinite",
+      "vh": false,
+      "kind": "Bắn súng · Khoa học viễn tưởng quân sự",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Heavy Rain",
+      "vh": false,
+      "kind": "Phiêu lưu · Trinh thám",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Hellblade: Senua's Sacrifice",
+      "vh": false,
+      "kind": "Phiêu lưu · Kinh dị tâm lý · Thần thoại",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Hogwarts Legacy",
+      "vh": false,
+      "kind": "Phép thuật",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Indiana Jones and the Great Circle",
+      "vh": false,
+      "kind": "Phiêu lưu",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "inFAMOUS Second Son",
+      "vh": false,
+      "kind": "Hành động · Siêu năng lực",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Judgment",
+      "vh": false,
+      "kind": "Hành động · Thám tử Kamurocho",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Kingdom Come: Deliverance II",
+      "vh": false,
+      "kind": "Nhập vai · Lịch sử",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Kingdom Hearts III",
+      "vh": false,
+      "kind": "Nhập vai hành động · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Life is Strange",
+      "vh": false,
+      "kind": "Phiêu lưu · Kể chuyện",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Like a Dragon: Infinite Wealth",
+      "vh": false,
+      "kind": "Nhập vai · Yakuza",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Lost Judgment",
+      "vh": false,
+      "kind": "Hành động · Thám tử",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Marvel's Spider-Man 2",
+      "vh": false,
+      "kind": "Siêu anh hùng · Hành động",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Mass Effect Legendary Edition",
+      "vh": false,
+      "kind": "Nhập vai · Khoa học viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Mass Effect: Andromeda",
+      "vh": false,
+      "kind": "Nhập vai · Khoa học viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Metal Gear Solid Delta: Snake Eater",
+      "vh": false,
+      "kind": "Hành động lén lút",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Metaphor: ReFantazio",
+      "vh": false,
+      "kind": "Nhập vai theo lượt · Kỳ ảo chính trị",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Metro 2033",
+      "vh": false,
+      "kind": "Bắn súng · Hậu tận thế",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Middle-earth: Shadow of Mordor",
+      "vh": false,
+      "kind": "Hành động · Kỳ ảo Trung Địa",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Middle-earth: Shadow of War",
+      "vh": false,
+      "kind": "Hành động · Kỳ ảo Trung Địa",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Monster Hunter Rise: Sunbreak",
+      "vh": false,
+      "kind": "Hành động săn quái",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Monster Hunter Wilds",
+      "vh": false,
+      "kind": "Săn quái · Nhập vai",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Monster Hunter: World",
+      "vh": false,
+      "kind": "Hành động săn quái",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Mortal Kombat 1",
+      "vh": false,
+      "kind": "Đối kháng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Need for Speed Heat",
+      "vh": false,
+      "kind": "Đua xe đường phố, hành động, truy đuổi cảnh sát",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "NieR Replicant ver.1.22474487139...",
+      "vh": false,
+      "kind": "Nhập vai hành động · Kỳ ảo u buồn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "NieR:Automata",
+      "vh": false,
+      "kind": "Nhập vai hành động · Khoa học viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Nioh",
+      "vh": false,
+      "kind": "Hành động · Nhật Bản thời Chiến Quốc",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Nioh 2",
+      "vh": false,
+      "kind": "Hành động · Nhật Bản thời Chiến Quốc",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Persona 3 Reload",
+      "vh": false,
+      "kind": "Nhập vai học đường",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Persona 4 Golden",
+      "vh": false,
+      "kind": "Nhập vai · Đời sống học đường Nhật",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Persona 5 Royal",
+      "vh": false,
+      "kind": "Nhập vai · Học đường",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "PRAGMATA",
+      "vh": false,
+      "kind": "Khoa học viễn tưởng, hành động, bắn súng và giải đố hacking",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Prey",
+      "vh": false,
+      "kind": "Bắn súng · Khoa học viễn tưởng kinh dị",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Prince of Persia: The Lost Crown",
+      "vh": false,
+      "kind": "Hành động · Thần thoại Ba Tư",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Ratchet & Clank: Rift Apart",
+      "vh": false,
+      "kind": "Hành động · Phiêu lưu không gian",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Resident Evil",
+      "vh": false,
+      "kind": "Kinh dị",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Resident Evil 3",
+      "vh": false,
+      "kind": "Kinh dị sinh tồn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Resident Evil 4",
+      "vh": false,
+      "kind": "Kinh dị · Hành động",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Resident Evil 6",
+      "vh": false,
+      "kind": "Kinh dị · Hành động",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Resident Evil 7: Biohazard",
+      "vh": false,
+      "kind": "Kinh dị sinh tồn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Resident Evil Requiem",
+      "vh": false,
+      "kind": "Kinh dị sinh tồn, hành động, điều tra sinh học",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Resonance of Fate",
+      "vh": false,
+      "kind": "Nhập vai · Steampunk",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Returnal",
+      "vh": false,
+      "kind": "Bắn súng · Roguelike · Kinh dị vũ trụ",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Rise of the Ronin",
+      "vh": false,
+      "kind": "Hành động thế giới mở",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Senua's Saga: Hellblade II",
+      "vh": false,
+      "kind": "Phiêu lưu · Kinh dị tâm lý · Thần thoại",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Shadow of the Colossus",
+      "vh": false,
+      "kind": "Phiêu lưu · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Sifu",
+      "vh": false,
+      "kind": "Hành động · Võ thuật",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Silent Hill 2",
+      "vh": false,
+      "kind": "Kinh dị tâm lý",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Silent Hill f",
+      "vh": false,
+      "kind": "Kinh dị tâm lý",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Sleeping Dogs",
+      "vh": false,
+      "kind": "Hành động · Xã hội đen Hồng Kông",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Sniper Ghost Warrior Contracts 2",
+      "vh": false,
+      "kind": "Quân sự, bắn tỉa chiến thuật",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Star Wars Jedi: Fallen Order",
+      "vh": false,
+      "kind": "Hành động · Phiêu lưu · Khoa học viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Star Wars Jedi: Survivor",
+      "vh": false,
+      "kind": "Khoa học viễn tưởng · Hành động",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Star Wars Outlaws",
+      "vh": false,
+      "kind": "Hành động phiêu lưu thế giới mở",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Starfield",
+      "vh": false,
+      "kind": "Nhập vai · Khoa học viễn tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Street Fighter 6",
+      "vh": false,
+      "kind": "Đối kháng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Tales of Arise",
+      "vh": false,
+      "kind": "Nhập vai hành động · Kỳ ảo",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Tekken 8",
+      "vh": false,
+      "kind": "Đối kháng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim",
+      "vh": false,
+      "kind": "Nhập vai · Kỳ ảo Bắc Âu",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "The First Berserker: Khazan",
+      "vh": false,
+      "kind": "Nhập vai hành động, dark fantasy, báo thù",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "The Last Guardian",
+      "vh": false,
+      "kind": "Phiêu lưu · Giải đố",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "The Last of Us Part II",
+      "vh": false,
+      "kind": "Hành động · Sinh tồn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "The Last of Us Part II Remastered",
+      "vh": false,
+      "kind": "Hành động · Sinh tồn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "vh": false,
+      "kind": "Phiêu lưu thế giới mở",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "The Legend of Zelda: Tears of the Kingdom",
+      "vh": false,
+      "kind": "Phiêu lưu thế giới mở",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "The Outer Worlds",
+      "vh": false,
+      "kind": "Nhập vai · Khoa học viễn tưởng châm biếm",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Uncharted 4: A Thief's End",
+      "vh": false,
+      "kind": "Phiêu lưu · Hành động",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Uncharted: The Lost Legacy",
+      "vh": false,
+      "kind": "Phiêu lưu · Truy tìm cổ vật",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Uncharted: The Nathan Drake Collection",
+      "vh": false,
+      "kind": "Phiêu lưu · Hành động",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Until Dawn",
+      "vh": false,
+      "kind": "Kinh dị · Phiêu lưu lựa chọn",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Watch Dogs",
+      "vh": false,
+      "kind": "Hacker",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Watch Dogs 2",
+      "vh": false,
+      "kind": "Hành động · Hacker",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Wolfenstein II: The New Colossus",
+      "vh": false,
+      "kind": "Bắn súng · Lịch sử giả tưởng",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Wuchang: Fallen Feathers",
+      "vh": false,
+      "kind": "Soulslike · Cổ phong cuối nhà Minh",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Yakuza 0",
+      "vh": false,
+      "kind": "Hành động · Yakuza",
+      "scope": "",
+      "source": ""
+    },
+    {
+      "name": "Yakuza Kiwami",
+      "vh": false,
+      "kind": "Hành động · Xã hội đen Nhật",
+      "scope": "",
+      "source": ""
+    }
+  ]
+}

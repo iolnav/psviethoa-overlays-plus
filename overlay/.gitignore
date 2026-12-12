@@ -1,0 +1,12 @@
+# Build artifacts
+bin/
+dist/
+*.o
+*.elf
+
+# Temp / Cache / Local references
+.cache/
+*.log
+onionHEN-main/
+sdk-master/
+ps5-new-overlay-main/

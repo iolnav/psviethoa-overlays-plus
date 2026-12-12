@@ -1,0 +1,72 @@
+diff --git a/cmake/CMakeLists.txt b/cmake/CMakeLists.txt
+index 8ce83cc..514c686 100644
+--- a/cmake/CMakeLists.txt
++++ b/cmake/CMakeLists.txt
+@@ -610,7 +610,7 @@ file (STRINGS "${REPO_ROOT}/VERSION_NUMBER" ORT_VERSION)
+ find_package(Threads)
+ # On Windows we directly use Windows APIs to do the job
+ # Android NDK doesn't provide the iconv lib.
+-if(NOT WIN32 AND NOT CMAKE_SYSTEM_NAME STREQUAL "Android")
++if(NOT WIN32 AND NOT CMAKE_SYSTEM_NAME STREQUAL "Android" AND NOT TM_PS5)
+   find_package(Iconv REQUIRED)
+   set(ICONV_LIB Iconv::Iconv)
+ endif()
+diff --git a/include/onnxruntime/core/platform/EigenNonBlockingThreadPool.h b/include/onnxruntime/core/platform/EigenNonBlockingThreadPool.h
+index 6416c83..20e4d7a 100644
+--- a/include/onnxruntime/core/platform/EigenNonBlockingThreadPool.h
++++ b/include/onnxruntime/core/platform/EigenNonBlockingThreadPool.h
+@@ -194,7 +194,10 @@ enum class PushResult {
+ //   allocation or expose stdlib.h aligned_alloc.  C++17 introduces
+ //   support for aligned allocation which we could use here.
+ 
+-#if defined(__x86_64__)
++#if defined(__PROSPERO__)
++// PS5 payload target: thread_local alignment is capped at 32 bytes
++#define ORT_FALSE_SHARING_BYTES 32
++#elif defined(__x86_64__)
+ #define ORT_FALSE_SHARING_BYTES 128
+ #else
+ #define ORT_FALSE_SHARING_BYTES 64
+diff --git a/onnxruntime/core/common/logging/logging.cc b/onnxruntime/core/common/logging/logging.cc
+index cc7b61d..3cc29c0 100644
+--- a/onnxruntime/core/common/logging/logging.cc
++++ b/onnxruntime/core/common/logging/logging.cc
+@@ -25,8 +25,10 @@
+ 
+ #if __FreeBSD__
+ #include <sys/thr.h>  // Use thr_self() syscall under FreeBSD to get thread id
++#if !defined(__PROSPERO__)
+ #include "logging.h"
+ #endif
++#endif
+ 
+ // C++20 has std::chrono::operator<< for std::chrono::system_clock::time_point but we need to check if usage is valid.
+ // define temporary macro ORT_USE_CXX20_STD_CHRONO to determine whether to use the std::chrono or date implementation.
+diff --git a/onnxruntime/core/common/utf8_util.h b/onnxruntime/core/common/utf8_util.h
+index 360d173..cec9070 100644
+--- a/onnxruntime/core/common/utf8_util.h
++++ b/onnxruntime/core/common/utf8_util.h
+@@ -165,8 +165,10 @@ inline bool utf8_validate(const unsigned char* s, size_t len, size_t& utf8_chars
+ // On Windows, use the Win32 MultiByteToWideChar/WideCharToMultiByte APIs instead.
+ #ifndef _WIN32
+ 
++#if !defined(__PROSPERO__)  // PS5: 16-bit wchar_t; the string ops are unused here
+ static_assert(sizeof(wchar_t) >= 4,
+               "Non-Windows UTF-8/wchar_t conversion helpers require wchar_t to be at least 32 bits.");
++#endif
+ 
+ /// Compute the number of UTF-8 bytes required to encode a wide string.
+ inline size_t WideToUtf8RequiredSize(const std::wstring& wstr) {
+diff --git a/onnxruntime/core/platform/posix/env.cc b/onnxruntime/core/platform/posix/env.cc
+index 2c03a13..c498f53 100644
+--- a/onnxruntime/core/platform/posix/env.cc
++++ b/onnxruntime/core/platform/posix/env.cc
+@@ -350,7 +350,7 @@ class PosixThread : public EnvThread {
+   static void* ThreadMain(void* param) {
+     std::unique_ptr<Param> p(static_cast<Param*>(param));
+     ORT_TRY {
+-#if !defined(__APPLE__) && !defined(__ANDROID__) && !defined(__wasm__) && !defined(_AIX)
++#if !defined(__APPLE__) && !defined(__ANDROID__) && !defined(__wasm__) && !defined(_AIX) && !defined(__PROSPERO__)
+       if (p->affinity.has_value() && !p->affinity->empty()) {
+         cpu_set_t cpuset;
+         CPU_ZERO(&cpuset);

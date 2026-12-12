@@ -1,0 +1,21 @@
+PSVH OVERLAY — MA NGUON (chep ngay 2026-12-09)
+
+Goc: smoxa/ps5-new-overlay (GPL-3.0), da sua them phan PSVIETHOA.
+
+Thu muc
+  common/   dung chung loader + payload (psvh_lang.h: chuoi Viet/Anh)
+  loader/   payload.elf chay rieng: tiem vao SceShellUI, dich vu cheat cong 8387,
+            chan DNS (psvh_dns.c), ghi bo nho cheat (psvh_cheat_*), tile, mvfg
+  payload/  chay trong SceShellUI: OSD, menu cheat (psvh_cheat_menu.cpp),
+            web cong 8386 (web_server.cpp), quat (psvh_fan.cpp), tay cam (psvh_pad.cpp)
+  Makefile  cua du an goc (GNU make + ps5-payload-sdk, chay tren Linux)
+  build_overlay.py  build tren Windows (khong can make):
+      python -X utf8 build_overlay.py --src <thu muc nay> --out <thu muc build>
+      can SDK o D:\ps5sdk (hoac bien PS5_SDK) + clang/ld.lld tren PATH
+
+Trang thai
+  Ma nguon nay la ban MOI NHAT, co tab "Tao Khung Hinh" (mvfg, chi GTA VI)
+  va chu tu cuon trong menu cheat. ELF dang chay tren may (c3465af6...)
+  la ban truoc khi them tab do (da tra ve theo yeu cau 2026-12-02).
+  Muon build ra dung ban dang chay: bo psvh_mvfg.c/.h + cac doan FG*/tab trong
+  psvh_cheat_daemon.c, main.c, psvh_cheat_menu.cpp.

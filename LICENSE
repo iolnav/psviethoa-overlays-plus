@@ -1,0 +1,33 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+PSVietHoa Overlays Plus (PS5 In-Game Translator, AI Voice Narration, OSD & Cheat Hub)
+Copyright (C) 2026 PSVietHoa Team (https://psviethoa.com)
+
+Based on ps5-new-overlay by smoxa (GPL-3.0) and ps5-payload-sdk by John Törnblom (GPL-3.0).
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+----------------------------------------------------------------------
+THIRD-PARTY COMPONENT & MODEL LICENSES (NON-COMMERCIAL / ATTRIBUTION)
+----------------------------------------------------------------------
+- ONNX Runtime v1.32.0: MIT License
+- PP-OCRv5 Mobile Detection Model: Apache License 2.0
+- VieSVTR v7 Vietnamese OCR Recognition Model: CC BY-NC 4.0 (Non-Commercial, Attribution required; see release/thuyetminh/models/ocr/LICENSE_VieSVTR.txt)
+- Kokoro-Vietnamese-Lite 24kHz TTS: Apache License 2.0 (see release/thuyetminh/models/tts/LICENSE_Kokoro_Vi_Lite.txt)
+- Trà Đá TTS 10M 24kHz (tsdocode/trada-tts): CC BY-NC-SA 4.0 (Non-Commercial, Attribution & ShareAlike; see release/thuyetminh/models/tts/LICENSE_TradaTTS.txt)
+- Piper VITS Vietnamese (CakeByVPBank): MIT License (see release/thuyetminh/models/tts/LICENSE_Piper_CSA.txt)
+- Mbed-TLS v2.28.9: Apache License 2.0 OR GPL-2.0-or-later
+- UI Design System adapted from unslop by Damir Sokolovsky (@heydamir): CC BY 4.0
+- stb_image_write: Public Domain / MIT License
