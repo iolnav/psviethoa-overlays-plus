@@ -1119,38 +1119,22 @@ void* translate_worker_thread(void*) {
       set = g_set;
     }
 
-    TmTrResult res;
-    tm_tr_translate(job.fresh, set.tr, true, &res);
-    std::string final_vi = res.text.empty() ? job.fresh : res.text;
-    std::string eng_tag = res.source.empty() ? "orig" : res.source;
-
-    /* If the game screen had no speaker label (e.g. speaker names OFF in God of War),
-     * strip leading "ATREUS: " from offline .vhbin Vietnamese lines so TV & TTS stay clean! */
-    if (!final_vi.empty() && strip_speaker_prefix(job.raw_acc) == job.raw_acc) {
-      std::string stripped_vi = strip_speaker_prefix(final_vi);
-      if (!stripped_vi.empty() && stripped_vi != final_vi) final_vi = stripped_vi;
-    }
+    /* Standalone Vietnamese-only mode: speak recognized subtitle directly (0 ms) */
+    std::string final_vi = job.fresh;
+    std::string eng_tag = "vi-direct";
 
     {
       std::lock_guard<std::mutex> g(g_mu);
-      add_log_locked(job.reg_idx, final_vi,
-                     (res.translated && job.fresh != final_vi) ? job.fresh : "",
-                     eng_tag, job.conf);
-      /* Only render TV subtitle overlay when text was actually translated (never duplicate already-Vietnamese game text) */
-      if (set.sub_enabled && set.tr.mode != TM_TR_OFF && res.translated && !final_vi.empty()) {
-        set_tv_subtitle_locked(job.reg_idx, final_vi, job.fresh, eng_tag, job.box);
-      } else if (set.tr.mode == TM_TR_OFF) {
-        g_sub.expires_at = 0;
-      }
+      add_log_locked(job.reg_idx, final_vi, "", eng_tag, job.conf);
+      g_sub.expires_at = 0; /* do not cover native Vietnamese game subtitles */
     }
 
-    tm_log("dịch [%s|%.1fms] %.2f: %s => %s",
-           eng_tag.c_str(), res.elapsed_ms, job.conf, job.fresh.c_str(), final_vi.c_str());
+    tm_log("đọc [%s] %.2f: %s", eng_tag.c_str(), job.conf, final_vi.c_str());
 
     if (set.tts_enabled && tm_tts_ready() && !final_vi.empty()) {
       std::string tts_vi = set.skip_speaker ? strip_speaker_prefix(final_vi) : final_vi;
       if (tts_vi.empty()) tts_vi = final_vi;
-      tm_tts_say(tts_vi.c_str(), set.voice.c_str(), (float)set.speed, set.volume, 0);
+      tm_tts_say(tts_vi.c_str(), set.voice.c_str(), (float)set.speed, set.volume, 2);
     }
   }
   return nullptr;
@@ -2205,7 +2189,7 @@ extern "C" int tm_service_start(void) {
     fprintf(f, "%d\n", (int)getpid());
     fclose(f);
   }
-  tm_tr_init(TM_ROOT "/viethoa", TM_ROOT "/cache");
+  /* Standalone Vietnamese-only mode: skip loading translation DBs/cache */
   {
     std::lock_guard<std::mutex> g(g_mu);
     load_settings_locked();
@@ -2222,7 +2206,7 @@ extern "C" int tm_service_start(void) {
   memset(&a, 0, sizeof a);
   a.sin_family = AF_INET;
   a.sin_port = htons(TM_PORT);
-  a.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
+  a.sin_addr.s_addr = htonl(INADDR_ANY);
   if (bind(fd, (struct sockaddr*)&a, sizeof a) != 0) {
     if (errno == EADDRINUSE) {
       pid_t me = getpid();

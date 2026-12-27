@@ -42,7 +42,7 @@ TARGETS = {
     },
     "engine": {
         "dir": TM_DIR,
-        "sources": ["tm_engine_main.cpp", "tm_service.cpp", "tm_translate.cpp",
+        "sources": ["tm_engine_main.cpp", "tm_service.cpp",
                     "tm_ocr.cpp", "tm_capture.c", "tm_tts.cpp"],
         "objdir": HERE / "build" / "engine",
         "out": "tm_engine.elf",

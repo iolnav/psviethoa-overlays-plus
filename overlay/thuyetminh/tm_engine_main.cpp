@@ -102,7 +102,7 @@ int main() {
     return 1;
   }
   boot_mark("4 service up");
-  notify("Thuyết Minh đã chạy.\nCài đặt ở tab Thuyết minh của PSVIETHOA OSD (cổng 8386).");
+  notify("Thuyết Minh (Tiếng Việt) đã chạy.\nMở trình duyệt tại http://<IP-PS5>:8390 để cấu hình.");
   while (tm_service_alive()) sleep(1);
   tm_log("engine thoát");
   boot_mark("5 exit");
